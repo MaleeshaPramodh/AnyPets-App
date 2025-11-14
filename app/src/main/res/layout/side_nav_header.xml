@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="150dp">
+
+    <ImageView
+        android:id="@+id/profilePic"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        tools:srcCompat="@tools:sample/avatars"
+        android:layout_gravity="bottom"
+        android:layout_margin="20dp"
+        android:visibility="gone"
+        />
+
+    <TextView
+        android:id="@+id/userName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Maleesha"
+        android:layout_gravity="center_vertical"
+        android:layout_marginStart="140dp"
+        android:textColor="@color/blue"
+        android:visibility="gone"
+        />
+    <TextView
+        android:id="@+id/userEmail"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="maleesha.pramodh.mph@gmail.com"
+        android:layout_gravity="center_vertical"
+        android:layout_marginTop="25dp"
+        android:layout_marginStart="140dp"
+        android:textColor="@color/purple"
+        android:visibility="gone"
+        />
+
+    <TextView
+        android:id="@+id/header_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:gravity="center"
+        android:text="Not logged in" />
+</FrameLayout>

@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">AnyPeTs</string>
+    <string name="home">Home</string>
+    <string name="profile">Profile</string>
+    <string name="order">Order</string>
+    <string name="wishlist">Wishlist</string>
+    <string name="messages">Messages</string>
+    <string name="setting">Setting</string>
+    <string name="login">Log In</string>
+    <string name="logout">Log Out</string>
+    <string name="categories">Categorise</string>
+    <string name="cart">Cart</string>
+    <string name="navigation_drawer_open">Open Navigation Drawer</string>
+    <string name="navigation_drawer_close">Close Navigation Drawer</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="title_activity_sign_in">SignInActivity</string>
+    <string name="title_home">Home</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="profiles">Profile</string>
+    <string name="title_notifications">Notifications</string>
+    <string name="login_title">Login To AnyPeTs</string>
+    <string name="forgot_password"><u>Forgot Password?</u></string>
+    <string name="signup_title">Sign Up To AnyPeTs</string>
+</resources>

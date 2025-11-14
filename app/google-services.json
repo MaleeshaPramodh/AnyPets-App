@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "959421806958",
+    "project_id": "anypets-8bf14",
+    "storage_bucket": "anypets-8bf14.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:959421806958:android:48d40ffcc864677646697f",
+        "android_client_info": {
+          "package_name": "com.mph.anypets"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "959421806958-prc89glfirb9regjuvq4tmfj1pad5ldk.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mph.anypets",
+            "certificate_hash": "3212f39d0e4304073934a19c12f8cab4359a961b"
+          }
+        },
+        {
+          "client_id": "959421806958-on4e15g1tg4nhodp39j7haus9ug930j7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCS4tC2tYpUqMdSgzvPbAnxoJ5CQFWUYwU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "959421806958-on4e15g1tg4nhodp39j7haus9ug930j7.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
